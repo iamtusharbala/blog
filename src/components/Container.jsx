@@ -52,10 +52,10 @@ const Container = () => {
           ServiceNow Developer |{" "}
           <a
             className="after:content-['_↗']"
-            href="https://www.infosys.com/"
+            href="https://www.wipro.com/"
             target="_blank"
           >
-            Infosys
+            Wipro
           </a>
         </p>
       </div>
