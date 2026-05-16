@@ -2,6 +2,20 @@ import React from "react";
 
 const experiences = [
   {
+    startYear: "Mar 2026",
+    position: "Senior Software Developer",
+    company: "Wipro",
+    description:
+      "Working as a ServiceNow Developer, responsible for developing and supporting ITSM solutions in a telecommunications environment. I work on workflow automation, platform customization, REST API integrations, dashboards, and reports to improve operational efficiency. I also develop modern ServiceNow applications using Build Agent and React JS to deliver scalable and user-friendly platform experiences.",
+    skills: [
+      "Workflow Automation",
+      "Platform Customization",
+      "REST API Integration",
+      "Dashboards & Reports",
+      "Build Agent",
+    ],
+  },
+  {
     startYear: "Jul 2021",
     endYear: "Feb 2026",
     position: "Associate Consultant",
@@ -15,18 +29,6 @@ const experiences = [
       "Service Portals",
       "Client Scripts",
       "Integrations",
-    ],
-  },
-  {
-    startYear: "Mar 2026",
-    position: "Senior Software Developer",
-    company: "Wipro",
-    description:
-      "Recently joined Wipro as a Senior Software Developer working for a telecom client. I'm focused on learning the platform and contributing to integration tasks such as REST APIs and scripted endpoints.",
-    skills: [
-      "REST API Integration",
-      "Scripted REST APIs",
-      "ServiceNow Integrations",
     ],
   },
 ];
